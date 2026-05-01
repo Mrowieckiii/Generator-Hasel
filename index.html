@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+   <div id="container">
+    <h2 id="phase">Generator Haseł</h2>
+    <h2><span id="pass-display"></span></h2>
+    <button id="copy-btn">Kopiuj</button>
+    <span id="copy-msg" style="display: none;">Skopiowano!</span>
+    <input id="range" min="8" max="25" value="12" type="range"><span id="length-range"></span>
+    <input id="checkbox1" type="checkbox"> Liczby
+    <input id="checkbox2" type="checkbox"> Symbole <br>
+    <button id="generate-btn">Generuj</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
